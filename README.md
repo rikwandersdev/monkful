@@ -117,14 +117,14 @@ directory you can play around with it.
     data = {'title': "Hello", 'text': "This is the content!"}
     headers = {'content-type': 'application/json; charset=utf-8'}
     
-    requests.put(
-        'http://127.0.0.1:5000/posts/',
+    requests.post(
+        'http://127.0.0.1:5000/articles/',
         data=json.dumps(data),
         headers=headers
     )
     ```
 
-7. See the result: [http://127.0.0.1:5000/posts/](http://127.0.0.1:5000/posts/)
+7. See the result: [http://127.0.0.1:5000/articles/](http://127.0.0.1:5000/articles/)
 
 ## Documentation
 
@@ -215,9 +215,9 @@ format for a field with a `DateTimeField` field serializer. It will then
 passed on to MongoEngine.
 
 The idea is that Monkful will provide appropriate serializers for all standard
-MongoEngine fields. Not all standard MongoEngine fields are covered yet, so if
-you miss something, you're very welcome to contribute. If you created custom
-MongoEngine fields, you can create custom Monkful field serializers for them.
+MongoEngine fields. Not all of them are covered. For the missing ones, and for
+your own custom MongoEngine fields, you can create custom Monkful field
+serializers.
 
 #### Field serializers
 
