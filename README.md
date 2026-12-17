@@ -38,10 +38,10 @@ requirements.txt.
 ## A quick example
 
 Here is a quick example on how you can use Monkful. The magic happens in step
-2 (`serializers.py`) and 3 (`resources.py`). This example is also available in
-the `example/` directory. If you clone the project, create a virtualenv,
-install the `requirements.txt` and run `python server.py` in the `example/`
-directory you can play around with it.
+2 (`serializers.py`) and 3 (`resources.py`). A similar example, with posts at
+`/posts/`, is in the `example/` directory. If you clone the project,
+create a virtualenv, install the `requirements.txt` and run `python server.py`
+in the `example/` directory you can play around with it.
 
 1. Create a [MongoEngine document](http://docs.mongoengine.org/en/latest/tutorial.html#defining-our-documents):
 
