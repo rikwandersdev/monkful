@@ -1,5 +1,9 @@
 # Monkful
 
+> **Note:** I wrote Monkful in 2013–2014 for the REST API behind TravelBird's
+> first iPhone and Android booking apps, where it ran in production. It is no
+> longer maintained, but the code and its tests are still here to read.
+
 Easily create RESTful API's for your MongoEngine documents. Inspired by Django
 REST framework.
 
@@ -7,7 +11,7 @@ Monkful combines [Flask-RESTful](http://flask-restful.readthedocs.org/en/latest/
 and [MongoEngine](http://mongoengine.org/) and provides an easy way to create
 RESTful resources for MongoEngine documents in a Flask project. It's inspired
 by [Django REST framework](http://django-rest-framework.org/)'s Views and
-Serializers (in Monkful they're called **Recources** and Serializers).
+Serializers (in Monkful they're called **Resources** and Serializers).
 
 ## Features
 
@@ -19,14 +23,15 @@ Serializers (in Monkful they're called **Recources** and Serializers).
 * POST multiple objects in one HTTP request
 * Update instead of overwrite embedded documents based on an identifier field
 
-## Development
+## Status
 
-Monkful is still very young and has few features. An advantage of this is that
-it's easy to contribute. Contributions are very welcome!
+Monkful is complete as far as the booking apps needed it, and is not being
+developed further. There is no pip package. The tests in `tests/` show how each
+type of request is handled.
 
 ## Installation
 
-There's no pip yet so you'll have to manually add the code to your project.
+Monkful is not on pip, so add the code to your project manually.
 Make sure you have MongoDB installed and installed the requirements in
 requirements.txt.
 
